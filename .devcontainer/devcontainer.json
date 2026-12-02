@@ -1,0 +1,89 @@
+{
+    "image": "swift:6.4.3-trixie",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "aaron-bond.better-comments",
+                "christian-kohler.path-intellisense",
+                "formulahendry.code-runner",
+                "GitHub.vscode-pull-request-github",
+                "IgorSbitnev.error-gutters",
+                "maattdd.gitless",
+                "ms-vscode.cpptools",
+                "oderwat.indent-rainbow",
+                "seunlanlege.action-buttons",
+                "SirTori.indenticator",
+                "swiftlang.swift-vscode",
+                "usernamehw.errorlens",
+                "vadimcn.vscode-lldb",
+                "vsls-contrib.gitdoc",
+                "yzhang.markdown-all-in-one",
+            ],
+            "settings": {
+                "actionButtons": {
+                    "commands": [
+                        {
+                            "cwd": "${workspaceFolder}",
+                            "name": "$(run-all) Run project",
+                            "useVsCodeApi": true,
+                            "command": "workbench.action.debug.start"
+                        },
+                        {
+                            "cwd": "{workspaceFolder}",
+                            "name": "$(pencil) Format file",
+                            "useVsCodeApi": true,
+                            "command": "editor.action.formatDocument"
+                        },
+                        {
+                            "name": "$(terminal-view-icon) New Terminal",
+                            "useVsCodeApi": true,
+                            "command": "workbench.action.terminal.newInActiveWorkspace"
+                        },
+                        {
+                            "name": "$(terminal-kill) Kill all Terminals",
+                            "useVsCodeApi": true,
+                            "command": "workbench.action.terminal.killAll"
+                        }
+                    ],
+                    "defaultColor": "none",
+                    "reloadButton": "↻",
+                    "loadNpmCommands": false
+                },
+                "chat.disableAIFeatures": true,
+                "editor.wordWrap": "on",
+                "editor.inlayHints.enabled": "off",
+                "editor.fontSize": 16,
+                "editor.rulers": [
+                    120
+                ],
+                "editor.tokenColorCustomizations": {
+                    "textMateRules": [
+                        {
+                            "scope": "comment",
+                            "settings": {
+                                "fontStyle": "italic"
+                            }
+                        }
+                    ]
+                },
+                                "errorLens.editorHoverPartsEnabled": {
+                    "messageEnabled": true,
+                    "sourceCodeEnabled": true
+                },
+                "errorLens.followCursor": "activeLine",
+                "errorLens.fontFamily": "Helvetica, Arial, sans",
+                "errorLens.fontStyleItalic": true,
+                "errorLens.gutterIconSet": "letter",
+                "errorLens.gutterIconsEnabled": true,
+                "errorLens.gutterIconSize": "80%",
+                "errorLens.statusBarColorsEnabled": true,
+                "errorLens.statusBarIconsEnabled": true,
+                "gitdoc.commitValidationLevel": "none",
+                "gitdoc.enabled": true,
+                "gitlens.showWhatsNewAfterUpgrades": false,
+                "gitlens.showWelcomeOnInstall": false,
+                "workbench.colorTheme": "Light 2026"
+            }
+        }
+    }
+}
