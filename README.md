@@ -1,3 +1,19 @@
+# 12SWE Software Engineering
+
+## Revision
+
+Complete the tasks in `Sources/RevisionTask/main.swift`, covering:
+
+1. `let` constants and `var` variables
+2. Basic maths
+3. String input
+4. Casting `String` to `Int`/`Double`e
+5. Safe unwrapping using `if let`
+6. Creating and modifying arrays
+7. Writing informative comments
+
+As part of this task, you will also be asked to complete a testing table in Google Classroom.
+
 # Swift Playground
 
 ## Open the project locally on your computer (Visual Studio Code + Docker)
