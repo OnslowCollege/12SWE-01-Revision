@@ -11,22 +11,22 @@
 // D   D O   O N  NN        T        E     D   D   I     T
 // DDDDD  OOO  N   N        T        EEEEE DDDDD IIIII   T    !
 
-// Write your code in Sources/SwiftPlayground/main.swift
+// Write your code in Sources/RevisionTask/main.swift
 
 import PackageDescription
 
 let package = Package(
-    name: "SwiftPlayground",
+    name: "RevisionTask",
     targets: [
         // Targets are the basic building blocks of a package, defining a module or a test suite.
         // Targets can depend on other targets in this package and products from dependencies.
         .executableTarget(
-            name: "SwiftPlayground"
+            name: "RevisionTask"
         ),
     ]
 )
 
-// Write your code in Sources/SwiftPlayground/main.swift
+// Write your code in Sources/RevisionTask/main.swift
 
 // Don't edit this file.
 // DON'T EDIT THIS FILE.
