@@ -10,7 +10,8 @@ Complete the tasks in `Sources/RevisionTask/main.swift`, covering:
 4. Casting `String` to `Int`/`Double`e
 5. Safe unwrapping using `if let`
 6. Creating and modifying arrays
-7. Writing informative comments
+7. Using loops to run code blocks many times each
+8. Writing informative comments
 
 As part of this task, you will also be asked to complete a testing table in Google Classroom.
 
