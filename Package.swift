@@ -23,6 +23,10 @@ let package = Package(
         .executableTarget(
             name: "RevisionTask"
         ),
+        .testTarget(
+            name: "RevisionTaskTests",
+            dependencies: ["RevisionTask"]
+        )
     ]
 )
 
